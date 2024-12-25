@@ -1,9 +1,10 @@
 Concepts:
-- grids
-- graph algorithms: cuts, connected components, bridges etc.
 - parsing
-- state search / pathfinding: BFS / DFS / Dijkstra / A*, heuristics
+- grids
+- graph algorithms: cuts, connected components, bridges, cliques etc.
+- path-finding and state-space search: BFS / DFS / Dijkstra / A*, heuristics
 - caching (memoization)
+- loop / cycle detection
 - constraint satisfaction
 - interval arithmetic
 - simple linear algebra
