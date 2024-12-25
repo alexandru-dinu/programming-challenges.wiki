@@ -7,5 +7,6 @@ Concepts:
 - loop / cycle detection
 - constraint satisfaction
 - interval arithmetic
+- modular arithmetic
 - simple linear algebra
 - geometry (e.g. polygons)
