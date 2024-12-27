@@ -1,4 +1,4 @@
-Concepts:
+# Advent of Code
 - parsing
 - grids
 - graph algorithms: cuts, connected components, bridges, cliques etc.
