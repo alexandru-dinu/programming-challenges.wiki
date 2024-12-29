@@ -32,3 +32,5 @@
 - modular arithmetic
 - simple linear algebra
 - geometry (e.g. polygons)
+
+See also: [450 Stars: A Categorization and Mega-Guide](https://www.reddit.com/r/adventofcode/comments/1gdw4cj).
